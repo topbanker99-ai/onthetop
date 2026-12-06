@@ -623,6 +623,11 @@ img{max-width:100%;width:100%;display:block;height:auto}
 .bigbtn .nbadge{background:#03C75A;color:#fff;font-weight:800;border-radius:5px;padding:1px 7px;font-size:.82rem}
 .bigbtn.review{background:#F1E5C8;border-color:#D4C5A0;color:#4A3B2A}
 .bigbtn .rstar{color:#D9A94E;font-size:1.02rem}
+.home-ctas{align-items:center}
+.bigbtn.naver{padding-top:9px;padding-bottom:9px}
+.bigbtn .nlabel{display:flex;flex-direction:column;align-items:flex-start;line-height:1.2}
+.bigbtn .nrate{font-size:.74rem;font-weight:600;color:#FFF1CF;margin-top:3px;letter-spacing:.01em}
+.bigbtn .nstar{color:#FFD36A}
 
 .home-brand{text-align:center;max-width:640px;margin:6px auto 20px;padding:0 20px;font-size:.86rem;color:#9a8c72;line-height:1.7}
 
@@ -648,10 +653,15 @@ img{max-width:100%;width:100%;display:block;height:auto}
 .tb-check svg{width:100%;height:100%;filter:drop-shadow(0 2px 5px rgba(3,199,90,.35))}
 .tb-text{flex:1}
 .tb-title{font-family:'Noto Serif KR',serif;font-size:1.08rem;font-weight:700;color:#3E3327;margin-bottom:3px}
-.tb-sub{font-size:.85rem;color:#8A7A63;line-height:1.55}
+.tb-sub{font-size:.85rem;color:#8A7A63;line-height:1.55;word-break:keep-all}
 .tb-stars{flex:0 0 auto;color:#D9A94E;font-size:1.05rem;letter-spacing:.14em;text-shadow:0 1px 2px rgba(160,120,40,.25)}
+.tb-rating{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;padding-left:20px;border-left:1px solid #E3D5B5;min-width:126px}
+.tb-rating .tb-stars{font-size:.92rem;letter-spacing:.12em}
+.tb-score{font-family:'Noto Serif KR',serif;font-size:1.75rem;font-weight:700;color:#3E3327;line-height:1.15}
+.tb-src{font-size:.74rem;color:#8A7A63;white-space:nowrap}
 @media (max-width:640px){
   .trust-badge{flex-direction:column;text-align:center;gap:10px;margin-left:18px;margin-right:18px}
+  .tb-rating{border-left:none;padding-left:0;border-top:1px solid #E3D5B5;padding-top:10px;align-self:stretch}
 }
 .testi-marquee{margin:16px 0 10px}
 
@@ -672,10 +682,16 @@ img{max-width:100%;width:100%;display:block;height:auto}
 .marquee{position:relative;width:100%;overflow:hidden;
   -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
   mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.track{display:flex;gap:16px;width:max-content;padding:4px 0;animation:marquee 480s linear infinite}
+.track{display:flex;align-items:flex-start;gap:16px;width:max-content;padding:4px 0;animation:marquee 480s linear infinite}
+.track>picture{display:block;flex:0 0 auto}
 .marquee:hover .track{animation-play-state:paused}
-.rimg{height:520px;width:auto !important;flex:0 0 auto;border-radius:14px;border:1px solid var(--line);background:#fff;box-shadow:0 4px 14px rgba(60,45,25,.08)}
-@media (max-width:600px){.rimg{height:400px}}
+.rimg{display:block;width:300px !important;height:auto !important;flex:0 0 auto;border-radius:14px;border:1px solid var(--line);background:#fff;box-shadow:0 4px 14px rgba(60,45,25,.08);cursor:zoom-in}
+@media (max-width:360px){.rimg{width:272px !important}}
+.rv-hint{text-align:center;font-size:.8rem;color:#9a8c72;margin:10px 0 0;padding:0 18px}
+.rv-lb{position:fixed;inset:0;z-index:200;display:flex;overflow:auto;padding:64px 14px 28px;background:rgba(28,22,14,.86);-webkit-overflow-scrolling:touch}
+.rv-lb[hidden]{display:none}
+.rv-lb img{display:block;margin:auto;width:min(100%,460px);height:auto;border-radius:14px;background:#fff;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+.rv-lb-close{position:fixed;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:none;background:rgba(255,255,255,.94);color:#3E3327;font-size:1.7rem;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.25)}
 @keyframes marquee{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.track{animation:none}.marquee{overflow-x:auto;mask-image:none;-webkit-mask-image:none}}
 
@@ -785,7 +801,8 @@ footer a[href^="tel:"],footer a[href^="mailto:"],#access a[href^="tel:"]{padding
         카카오톡 바로가기
       </a>
       <a class="bigbtn naver" href="https://map.naver.com/p/entry/place/1653118958" target="_blank" rel="noopener">
-        <span class="nbadge">N</span> 네이버 예약하기
+        <span class="nbadge">N</span>
+        <span class="nlabel"><span class="nmain">네이버 예약하기</span><span class="nrate"><span class="nstar" aria-hidden="true">★</span> 네이버 평점 4.94</span></span>
       </a>
       <a class="bigbtn review" href="#testimonials">
         <span class="rstar">★</span> 고객후기 보러가기
@@ -797,63 +814,41 @@ footer a[href^="tel:"],footer a[href^="mailto:"],#access a[href^="tel:"]{padding
       <p class="mini-head">다녀가신 분들의 이야기 — 네이버 방문자 리뷰</p>
       <div class="marquee" aria-label="방문자 후기 목록">
       <div class="track">
-        <img class="rimg" src="reviews/r054.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="532" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r055.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="812" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r056.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="625" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r057.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="452" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r058.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="494" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r059.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="546" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r060.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="598" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r061.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="545" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r062.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="745" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r001.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="423" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r002.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="266" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r003.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="384" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r004.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="219" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r005.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="357" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r006.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="394" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r007.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="410" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r008.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="410" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r009.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="360" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r010.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="389" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r011.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="358" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r013.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="347" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r014.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="405" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r015.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="319" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r016.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="322" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r017.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="254" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r018.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="483" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r020.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="551" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r021.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="466" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r022.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="628" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r023.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="455" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r024.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="426" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r025.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="519" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r026.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="1061" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r027.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="455" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r028.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="435" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r029.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="408" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r030.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="475" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r031.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="1196" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r032.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="484" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r034.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="590" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r035.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="313" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r036.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="1033" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r037.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="365" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r038.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="312" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r040.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="382" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r041.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="651" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r042.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="705" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r045.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="392" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r046.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="514" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r047.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="1224" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r048.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="363" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r049.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="311" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r050.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="311" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r051.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="344" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r052.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="396" height="800" loading="lazy" decoding="async" onerror="this.remove()">
+<picture><source type="image/webp" srcset="reviews/n002.webp"><img class="rimg" src="reviews/n002.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n003.webp"><img class="rimg" src="reviews/n003.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1618" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n004.webp"><img class="rimg" src="reviews/n004.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1518" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n006.webp"><img class="rimg" src="reviews/n006.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1374" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n007.webp"><img class="rimg" src="reviews/n007.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n008.webp"><img class="rimg" src="reviews/n008.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1470" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n009.webp"><img class="rimg" src="reviews/n009.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1618" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n010.webp"><img class="rimg" src="reviews/n010.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1514" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n011.webp"><img class="rimg" src="reviews/n011.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n013.webp"><img class="rimg" src="reviews/n013.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n014.webp"><img class="rimg" src="reviews/n014.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n015.webp"><img class="rimg" src="reviews/n015.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n016.webp"><img class="rimg" src="reviews/n016.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n017.webp"><img class="rimg" src="reviews/n017.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n018.webp"><img class="rimg" src="reviews/n018.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n019.webp"><img class="rimg" src="reviews/n019.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1514" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n020.webp"><img class="rimg" src="reviews/n020.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1470" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n021.webp"><img class="rimg" src="reviews/n021.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n022.webp"><img class="rimg" src="reviews/n022.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1522" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n023.webp"><img class="rimg" src="reviews/n023.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n024.webp"><img class="rimg" src="reviews/n024.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1518" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n025.webp"><img class="rimg" src="reviews/n025.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n026.webp"><img class="rimg" src="reviews/n026.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n027.webp"><img class="rimg" src="reviews/n027.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1518" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n028.webp"><img class="rimg" src="reviews/n028.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1518" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n029.webp"><img class="rimg" src="reviews/n029.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1466" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n031.webp"><img class="rimg" src="reviews/n031.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1602" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n032.webp"><img class="rimg" src="reviews/n032.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1650" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n034.webp"><img class="rimg" src="reviews/n034.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n030.webp"><img class="rimg" src="reviews/n030.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 4.5)" width="780" height="1594" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n033.webp"><img class="rimg" src="reviews/n033.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 4.5)" width="780" height="1714" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n005.webp"><img class="rimg" src="reviews/n005.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 4)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
       </div>
     </div>
+      <p class="rv-hint">후기 이미지를 누르면 크게 볼 수 있어요</p>
     </div>
   </section>
 
@@ -1062,68 +1057,50 @@ footer a[href^="tel:"],footer a[href^="mailto:"],#access a[href^="tel:"]{padding
         <p class="tb-title serif">100% 실제 네이버 등록 리뷰</p>
         <p class="tb-sub">아래에 흐르는 후기는 네이버 플레이스에 지금도 등록되어 있는 방문자 리뷰를 그대로 캡처한 이미지입니다.</p>
       </div>
-      <span class="tb-stars" aria-hidden="true">★★★★★</span>
+      <div class="tb-rating">
+        <span class="tb-stars" aria-hidden="true">★★★★★</span>
+        <span class="tb-score">4.94</span>
+        <span class="tb-src">네이버 평점 · 리뷰 170+</span>
+      </div>
     </div>
     <div class="testi-marquee">
       <div class="marquee" aria-label="방문자 후기 목록">
       <div class="track">
-        <img class="rimg" src="reviews/r054.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="532" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r055.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="812" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r056.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="625" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r057.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="452" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r058.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="494" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r059.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="546" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r060.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="598" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r061.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="545" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r062.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="745" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-<img class="rimg" src="reviews/r001.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="423" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r002.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="266" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r003.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="384" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r004.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="219" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r005.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="357" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r006.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="394" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r007.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="410" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r008.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="410" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r009.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="360" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r010.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="389" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r011.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="358" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r013.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="347" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r014.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="405" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r015.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="319" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r016.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="322" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r017.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="254" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r018.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="483" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r020.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="551" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r021.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="466" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r022.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="628" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r023.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="455" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r024.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="426" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r025.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="519" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r026.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="1061" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r027.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="455" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r028.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="435" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r029.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="408" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r030.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="475" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r031.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="1196" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r032.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="484" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r034.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="590" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r035.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="313" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r036.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="1033" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r037.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="365" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r038.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="312" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r040.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="382" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r041.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="651" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r042.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="705" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r045.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="392" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r046.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="514" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r047.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="1224" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r048.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="363" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r049.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="311" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r050.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="311" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r051.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="344" height="800" loading="lazy" decoding="async" onerror="this.remove()">
-        <img class="rimg" src="reviews/r052.jpg" alt="스튜디오 온더탑 네이버 방문자 후기 캡처" width="396" height="800" loading="lazy" decoding="async" onerror="this.remove()">
+<picture><source type="image/webp" srcset="reviews/n002.webp"><img class="rimg" src="reviews/n002.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n003.webp"><img class="rimg" src="reviews/n003.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1618" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n004.webp"><img class="rimg" src="reviews/n004.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1518" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n006.webp"><img class="rimg" src="reviews/n006.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1374" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n007.webp"><img class="rimg" src="reviews/n007.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n008.webp"><img class="rimg" src="reviews/n008.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1470" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n009.webp"><img class="rimg" src="reviews/n009.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1618" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n010.webp"><img class="rimg" src="reviews/n010.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1514" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n011.webp"><img class="rimg" src="reviews/n011.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n013.webp"><img class="rimg" src="reviews/n013.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n014.webp"><img class="rimg" src="reviews/n014.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n015.webp"><img class="rimg" src="reviews/n015.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n016.webp"><img class="rimg" src="reviews/n016.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n017.webp"><img class="rimg" src="reviews/n017.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n018.webp"><img class="rimg" src="reviews/n018.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n019.webp"><img class="rimg" src="reviews/n019.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1514" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n020.webp"><img class="rimg" src="reviews/n020.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1470" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n021.webp"><img class="rimg" src="reviews/n021.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n022.webp"><img class="rimg" src="reviews/n022.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1522" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n023.webp"><img class="rimg" src="reviews/n023.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n024.webp"><img class="rimg" src="reviews/n024.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1518" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n025.webp"><img class="rimg" src="reviews/n025.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n026.webp"><img class="rimg" src="reviews/n026.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n027.webp"><img class="rimg" src="reviews/n027.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1518" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n028.webp"><img class="rimg" src="reviews/n028.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1518" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n029.webp"><img class="rimg" src="reviews/n029.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1466" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n031.webp"><img class="rimg" src="reviews/n031.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1602" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n032.webp"><img class="rimg" src="reviews/n032.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1650" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n034.webp"><img class="rimg" src="reviews/n034.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 5)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n030.webp"><img class="rimg" src="reviews/n030.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 4.5)" width="780" height="1594" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n033.webp"><img class="rimg" src="reviews/n033.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 4.5)" width="780" height="1714" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
+<picture><source type="image/webp" srcset="reviews/n005.webp"><img class="rimg" src="reviews/n005.jpg" alt="스튜디오 온더탑 네이버 방문자 리뷰 캡처 (별점 4)" width="780" height="1566" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></picture>
       </div>
     </div>
+      <p class="rv-hint">후기 이미지를 누르면 크게 볼 수 있어요</p>
     </div>
     <div class="pagetext" style="max-width:1060px">
       <h2 class="serif">고객후기 — 광교 온더탑 파티룸&사진관 이용 후기</h2>
@@ -1257,6 +1234,11 @@ footer a[href^="tel:"],footer a[href^="mailto:"],#access a[href^="tel:"]{padding
   <a class="btn" href="https://map.naver.com/p/entry/place/1653118958" target="_blank" rel="noopener">네이버 예약</a>
 </div>
 
+<div id="rvLightbox" class="rv-lb" hidden role="dialog" aria-modal="true" aria-label="후기 크게 보기">
+  <button type="button" class="rv-lb-close" aria-label="닫기">×</button>
+  <img alt="">
+</div>
+
 <footer>
   <div class="cols">
     <div>
@@ -1312,6 +1294,20 @@ document.querySelectorAll('.track').forEach(t => {
   Array.from(t.children).forEach((c,i)=>{ if(i>=base) c.setAttribute('aria-hidden','true'); });
   t.style.animationDuration = Math.round(t.children.length * 5.2) + 's';
 });
+
+// 후기 캡처: 누르면 크게 보기 (바깥·× 누르거나 Esc로 닫기)
+(() => {
+  const lb = document.getElementById('rvLightbox'); if (!lb) return;
+  const big = lb.querySelector('img'), btn = lb.querySelector('.rv-lb-close');
+  const close = () => { lb.hidden = true; big.removeAttribute('src'); document.documentElement.style.overflow = ''; };
+  document.addEventListener('click', e => {
+    const img = e.target.closest && e.target.closest('img.rimg'); if (!img) return;
+    big.src = img.currentSrc || img.src; big.alt = img.alt;
+    lb.hidden = false; lb.scrollTop = 0; document.documentElement.style.overflow = 'hidden'; btn.focus();
+  });
+  lb.addEventListener('click', e => { if (e.target !== big) close(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !lb.hidden) close(); });
+})();
 
 // 후기 캡처: 대표 사진·글꼴을 먼저 받고, 페이지 로딩이 끝나면 나머지를 이어서 받음
 window.addEventListener('load', () => {
