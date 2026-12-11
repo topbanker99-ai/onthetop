@@ -761,6 +761,26 @@ footer a[href^="tel:"],footer a[href^="mailto:"],#access a[href^="tel:"]{padding
   .tabs a{padding:9px 10px 7px;font-size:.9rem;border-bottom-width:2px}
 }
 </style>
+<style>
+.hx{position:relative;overflow:hidden;background:#14110e center/cover no-repeat;color:#fff;min-height:560px;display:flex;align-items:center}
+.hx::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,10,8,.78) 0%,rgba(12,10,8,.55) 38%,rgba(12,10,8,0) 62%)}
+.hx-in{position:relative;z-index:1;width:100%;max-width:1240px;margin:0 auto;padding:56px 40px}
+.hx-txt{max-width:540px}
+.hx-eyebrow{font-size:.78rem;letter-spacing:.34em;color:var(--hxc,#E8C98A);margin-bottom:16px}
+.hx-title{font-family:'Noto Serif KR',serif;font-weight:700;color:#fff;line-height:1.25;word-break:keep-all;font-size:clamp(1.9rem,3.6vw,2.9rem)}
+.hx-line{width:44px;height:2px;background:var(--hxc,#E8C98A);margin:18px 0}
+.hx-brand{font-size:.84rem;color:#d9cfbd;margin-bottom:10px}
+.hx-desc{font-size:1.02rem;color:#f1e9da;line-height:1.75;word-break:keep-all}
+.hx-btns{margin-top:26px;display:flex;gap:10px;flex-wrap:wrap}
+.hx .btn.hx-naver{background:#03C75A;border-color:#03C75A;color:#fff}
+.hx-propose{background-image:url('images/hero-propose-1920.webp');--hxc:#F0B45C;--mx:76%}
+@media (max-width:760px){
+  .hx{min-height:0;align-items:flex-end;background-position:var(--mx,78%) top;background-size:auto 300px}
+  .hx::before{background:linear-gradient(180deg,rgba(12,10,8,0) 0,rgba(12,10,8,.1) 170px,#14110e 290px)}
+  .hx-in{padding:236px 22px 30px}
+  .hx-desc{font-size:.95rem}
+}
+</style>
 <link rel="alternate" type="application/rss+xml" title="스튜디오 온더탑" href="https://onthetop.kr/rss.xml">
 </head>
 <body>
@@ -946,6 +966,7 @@ footer a[href^="tel:"],footer a[href^="mailto:"],#access a[href^="tel:"]{padding
     </div>
   </section>
   <section class="page" id="propose">
+    <div class="hx hx-propose"><div class="hx-in"><div class="hx-txt"><p class="hx-eyebrow">PROPOSE</p><p class="hx-title">광교 프로포즈</p><div class="hx-line"></div><p class="hx-brand">스튜디오 온더탑 · 광교 SK뷰레이크타워 35층</p><p class="hx-desc">광교의 야경 위에서 준비하는 프로포즈. 도착만 하면 완성된 프로포즈 무대가 기다리고 있습니다.</p><div class="hx-btns"><a class="btn hx-naver" href="https://map.naver.com/p/entry/place/1653118958" target="_blank" rel="noopener">네이버 예약</a><a class="btn kakao" href="https://open.kakao.com/o/sBq7eswe" target="_blank" rel="noopener">카카오톡 문의</a></div></div></div></div>
     <div class="stack">
       <img src="images/propose_hero.jpg" alt="당신의 완벽한 프로포즈를 위해 — 스튜디오 온더탑 프로포즈 셋팅, 광교 프로포즈 장소" width="713" height="870" loading="lazy">
       <img src="images/party3.jpg" alt="꽃아치 포토존 앞 브라이덜샤워 단체 사진 — 광교 온더탑 파티룸" width="1448" height="1086" loading="lazy">
