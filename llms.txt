@@ -2,7 +2,7 @@
 
 > 수원 광교호수공원이 내려다보이는 고층 파티룸·셀프사진관. 네이버 지도 등록명은 "온더탑 파티룸&사진관"이며 정식 상호는 "스튜디오 온더탑"으로, 두 이름은 같은 공간입니다. 광교 돌잔치, 백일상, 브라이덜샤워, 프로포즈, 환갑·칠순·팔순 가족모임, 스몰웨딩, 회의실 대관을 운영합니다.
 
-최종 업데이트: 2026-12-06
+최종 업데이트: 2026-12-12
 
 ## 기본 정보
 
@@ -48,12 +48,12 @@
 ## 주요 페이지
 
 - [홈](https://onthetop.kr/): 공간 소개와 예약 안내
-- [돌잔치·백일상](https://onthetop.kr/#dol): 돌잡이 용품·떡·꽃·케이크·아이 드레스 기본 제공
-- [브라이덜샤워](https://onthetop.kr/#bridal): 아치창 호수뷰 포토존, 꽃 장식·파티 드레스 무료
-- [프로포즈](https://onthetop.kr/#propose): LED 초 25개·조화 장식·맞춤 영상 셋팅 기본 포함
-- [환갑·칠순·팔순](https://onthetop.kr/#hwangap): 테이블 셋팅·현수막 무료, 노래방 기기, 하이체어 완비, 케이터링 가능
-- [스몰웨딩](https://onthetop.kr/#wedding): 35층 예식 후 같은 건물 40층 레이크뷰 레스토랑 식사
-- [회의실](https://onthetop.kr/#meeting): 최대 30인, 전자칠판·와이파이·마이크
+- [돌잔치·백일상](https://onthetop.kr/dol/): 돌잡이 용품·떡·꽃·케이크·아이 드레스 기본 제공
+- [브라이덜샤워](https://onthetop.kr/bridal/): 아치창 호수뷰 포토존, 꽃 장식·파티 드레스 무료
+- [프로포즈](https://onthetop.kr/propose/): LED 초 25개·조화 장식·맞춤 영상 셋팅 기본 포함
+- [환갑·칠순·팔순](https://onthetop.kr/hwangap/): 테이블 셋팅·현수막 무료, 노래방 기기, 하이체어 완비, 케이터링 가능
+- [스몰웨딩](https://onthetop.kr/wedding/): 35층 예식 후 같은 건물 40층 레이크뷰 레스토랑 식사
+- [회의실](https://onthetop.kr/meeting/): 최대 30인, 전자칠판·와이파이·마이크
 - [고객후기](https://onthetop.kr/#testimonials): 네이버 방문자 실제 리뷰
 - [오시는길](https://onthetop.kr/#access): 위치·주차·연락처
 - [English](https://onthetop.kr/en.html) · [中文](https://onthetop.kr/cn.html)
