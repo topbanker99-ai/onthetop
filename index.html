@@ -733,6 +733,18 @@ details p{padding:0 20px 16px;color:var(--brown-soft);font-size:.93rem}
 /* ── 플로팅 예약 버튼 ── */
 .float-cta{position:fixed;right:16px;bottom:18px;display:flex;flex-direction:column;gap:10px;z-index:80}
 .float-cta a{box-shadow:0 8px 20px rgba(60,45,25,.22)}
+.float-cta .fc-sub{display:none}
+.float-cta .fc-naver{background:#03C75A;border-color:#03C75A;color:#fff}
+.float-cta .fc-naver:hover{background:#02b350;border-color:#02b350}
+/* 모바일: 화면 아래 전체 폭 예약 바 (네이버 예약 왼쪽, 카카오톡 오른쪽) */
+@media (max-width:760px){
+  .float-cta{left:0;right:0;bottom:0;flex-direction:row-reverse;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));background:rgba(246,238,219,.97);border-top:1px solid #DFD2B4;box-shadow:0 -6px 18px rgba(60,45,25,.10)}
+  .float-cta a{flex:1 1 0;min-width:0;box-shadow:none;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:50px;padding:6px 10px;font-size:.98rem;line-height:1.15;text-align:center;white-space:nowrap}
+  .float-cta .fc-naver{background:#03C75A;border-color:#03C75A;color:#fff}
+  .float-cta .fc-naver:hover{background:#02b350}
+  .float-cta .fc-sub{display:block;font-size:.72rem;font-weight:500;margin-top:3px;opacity:.95}
+  body{padding-bottom:calc(68px + env(safe-area-inset-bottom,0px))}
+}
 
 footer{border-top:1px solid var(--line);background:var(--brown);color:#D8CDB9;padding:40px 0 34px;font-size:.88rem;margin-top:50px}
 footer .cols{max-width:1060px;margin:0 auto;padding:0 22px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
@@ -1311,9 +1323,9 @@ footer a[href^="tel:"],footer a[href^="mailto:"],#access a[href^="tel:"]{padding
   </section>
 </main>
 
-<div class="float-cta">
-  <a class="btn kakao" href="https://open.kakao.com/o/sBq7eswe" target="_blank" rel="noopener">카카오톡 문의</a>
-  <a class="btn" href="https://map.naver.com/p/entry/place/1653118958" target="_blank" rel="noopener">네이버 예약</a>
+<div class="float-cta" aria-label="예약·문의 바로가기">
+  <a class="btn kakao fc-kakao" href="https://open.kakao.com/o/sBq7eswe" target="_blank" rel="noopener">카카오톡 문의</a>
+  <a class="btn fc-naver" href="https://map.naver.com/p/entry/place/1653118958" target="_blank" rel="noopener"><span class="fc-main">네이버 예약</span><span class="fc-sub">★ 네이버 평점 4.94</span></a>
 </div>
 
 <div id="rvLightbox" class="rv-lb" hidden role="dialog" aria-modal="true" aria-label="후기 크게 보기">
