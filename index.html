@@ -774,11 +774,23 @@ footer a[href^="tel:"],footer a[href^="mailto:"],#access a[href^="tel:"]{padding
 .hx-btns{margin-top:26px;display:flex;gap:10px;flex-wrap:wrap}
 .hx .btn.hx-naver{background:#03C75A;border-color:#03C75A;color:#fff}
 .hx-propose{background-image:url('images/hero-propose-1920.webp');--hxc:#F0B45C;--mx:76%}
+.hx-wedding{background-image:url('images/hero-wedding-1920.webp');--hxc:#F2B8C6;--mx:82%}
+.hx.iv{background-color:#EDE1C6;color:#3E3327}
+.hx.iv::before{background:linear-gradient(90deg,#EDE1C6 0%,#EDE1C6 37%,rgba(237,225,198,.86) 42%,rgba(237,225,198,.5) 47%,rgba(237,225,198,.18) 52%,rgba(237,225,198,0) 57%)}
+.hx.iv::after{content:"";position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;background:linear-gradient(90deg,rgba(237,225,198,0) 40%,rgba(237,225,198,.7) 45%,rgba(237,225,198,.45) 52%,rgba(237,225,198,0) 68%)}
+.hx.iv .hx-title{color:#3E3327}
+.hx.iv .hx-eyebrow{color:color-mix(in srgb,var(--hxc) 45%,#4A3B2A)}
+.hx.iv .hx-line{background:color-mix(in srgb,var(--hxc) 60%,#4A3B2A)}
+.hx.iv .hx-brand{color:#8A7A63}
+.hx.iv .hx-desc{color:#4A3B2A}
+@media (min-width:761px){.hx.iv .hx-txt{max-width:440px}.hx.iv .hx-title{white-space:nowrap}}
 @media (max-width:760px){
   .hx{min-height:0;align-items:flex-end;background-position:var(--mx,78%) top;background-size:auto 300px}
   .hx::before{background:linear-gradient(180deg,rgba(12,10,8,0) 0,rgba(12,10,8,.1) 170px,#14110e 290px)}
   .hx-in{padding:236px 22px 30px}
   .hx-desc{font-size:.95rem}
+  .hx.iv::before,.hx.iv::after{display:none}
+  .hx.iv .hx-in{padding-top:326px}
 }
 </style>
 <link rel="alternate" type="application/rss+xml" title="스튜디오 온더탑" href="https://onthetop.kr/rss.xml">
@@ -1065,6 +1077,7 @@ footer a[href^="tel:"],footer a[href^="mailto:"],#access a[href^="tel:"]{padding
     </div>
   </section>
       <section class="page" id="wedding">
+    <div class="hx iv hx-wedding"><div class="hx-in"><div class="hx-txt"><p class="hx-eyebrow">SMALL WEDDING</p><p class="hx-title">광교 스몰웨딩</p><div class="hx-line"></div><p class="hx-brand">스튜디오 온더탑 · 광교 SK뷰레이크타워 35층</p><p class="hx-desc">가까운 가족과 친구만 모시고 올리는 작은 결혼식.</p><div class="hx-btns"><a class="btn hx-naver" href="https://map.naver.com/p/entry/place/1653118958" target="_blank" rel="noopener">네이버 예약</a><a class="btn kakao" href="https://open.kakao.com/o/sBq7eswe" target="_blank" rel="noopener">카카오톡 문의</a></div></div></div></div>
     <div class="stack">
       <img src="https://cdn.imweb.me/thumbnail/20260221/d6e83df6cace4.jpg" alt="광교 스몰웨딩 예식 촬영 — 스튜디오 온더탑" width="860" height="1100" loading="lazy">
       <img src="https://cdn.imweb.me/thumbnail/20260221/b1fcec1a9f136.jpg" alt="스몰웨딩 기념 촬영과 하객 — 광교 작은 결혼식" width="860" height="1100" loading="lazy">
