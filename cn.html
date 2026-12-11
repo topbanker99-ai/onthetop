@@ -545,6 +545,24 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
 .contact-btn.primary{background:var(--naver);border-color:var(--naver);color:#fff}
 .contact-btn.primary em{color:rgba(255,255,255,.85)}
 .contact-btn.primary:hover{background:#02a94d;border-color:#02a94d}
+.hero-rating{margin-top:26px;font-size:.84rem;letter-spacing:.1em;opacity:0;animation:rise 1s 1.5s forwards}
+.hero-rating a{color:rgba(255,255,255,.92);border-bottom:1px solid rgba(255,255,255,.45);padding-bottom:2px}
+.hero-rating b{color:#f3d48a;font-weight:500}
+.intl-box{margin-top:36px;padding:24px 26px;background:var(--white);border:1px solid var(--line);border-left:3px solid var(--gold)}
+.intl-title{font-family:var(--serif-sc);font-weight:600;letter-spacing:.06em;color:var(--ink);margin-bottom:10px}
+.intl-box ul{margin:0 0 18px;padding-left:1.1em;color:var(--ink-soft);font-size:.9rem;line-height:1.75}
+.intl-box li{margin-bottom:6px}
+.intl-box .btn{padding:13px 28px;font-size:.8rem;letter-spacing:.14em}
+.taxi-card{margin-top:28px;padding:22px 24px;background:var(--ink);color:var(--ivory);border-radius:4px}
+.taxi-label{font-size:.75rem;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;margin-bottom:10px}
+.taxi-ko,.taxi-sub{font-family:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+.taxi-ko{font-size:1.35rem;font-weight:600;line-height:1.5;letter-spacing:.01em}
+.taxi-sub{font-size:.95rem;opacity:.8;margin-top:4px}
+.taxi-copy{margin-top:14px;background:transparent;color:var(--ivory);border:1px solid rgba(255,255,255,.45);padding:10px 18px;font-size:.78rem;letter-spacing:.12em;cursor:pointer;font-family:inherit}
+.taxi-copy:hover{background:rgba(255,255,255,.1)}
+.map-tip{font-size:.78rem;color:#a39d92;margin-top:10px;letter-spacing:.04em;line-height:1.6}
+.loc-row dd a{color:inherit;border-bottom:1px solid var(--line)}
+@media (max-width:420px){.contact-btn em{display:none}.contact-btn{padding:18px 22px}}
 .contact-tip{font-size:.78rem;color:#a39d92;margin-top:18px;letter-spacing:.06em}
 .loc-video{max-width:1180px;margin:70px auto 0}
 .loc-video h4{font-family:var(--serif-sc);font-size:1.05rem;font-weight:600;letter-spacing:.14em}
@@ -604,7 +622,7 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
     <a href="#location">交通指南</a>
     <a class="nav-book js-book" href="#booking">在线预约</a>
     <span class="lang">
-      <a href="https://onthetop.kr/" target="_blank" rel="noopener">KR</a>
+      <a href="https://onthetop.kr/">KR</a>
       <span class="cur">中文</span>
       <a href="https://onthetop.kr/en.html">EN</a>
     </span>
@@ -623,6 +641,7 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
       <a class="btn btn-gold" href="https://open.kakao.com/o/sBq7eswe" target="_blank" rel="noopener">KakaoTalk 咨询</a>
       <a class="btn btn-ghost" href="#location">查看位置</a>
     </div>
+    <p class="hero-rating"><a href="https://onthetop.kr/#testimonials"><b>★ 4.94</b> / 5 · NAVER 170+ 条评价</a></p>
   </div>
   <div class="hero-scroll">SCROLL</div>
 </section>
@@ -706,6 +725,15 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
       <a class="btn btn-gold" href="https://open.kakao.com/o/sBq7eswe" target="_blank" rel="noopener">KakaoTalk 咨询</a>
     </div>
     <p class="booking-note">※ NAVER 预约页面为韩文界面。如有不便，可通过 KakaoTalk 留言咨询（可发送中文留言）。</p>
+    <div class="intl-box reveal">
+      <p class="intl-title">在海外或没有韩国账号？</p>
+      <ul>
+        <li>NAVER 预约需要 NAVER 账号。预约页面为韩文，可使用浏览器的翻译功能（Chrome、Safari）查看中文。</li>
+        <li>没有 NAVER 或 KakaoTalk？请发邮件告诉我们日期、时间、人数和活动类型，我们会尽快回复。</li>
+        <li>所有价格均以韩元（₩，KRW）计算。</li>
+      </ul>
+      <a class="btn btn-gold" href="mailto:onthetop88@naver.com?subject=%E9%A2%84%E7%BA%A6%E5%92%A8%E8%AF%A2%20-%20Studio%20On%20The%20Top&amp;body=%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E6%97%B6%E9%97%B4/%E5%A5%97%E9%A4%90%EF%BC%9A%0A%E4%BA%BA%E6%95%B0%EF%BC%9A%0A%E6%B4%BB%E5%8A%A8%E7%B1%BB%E5%9E%8B%EF%BC%9A%0A%E5%A7%93%E5%90%8D%EF%BC%9A%0A%E8%81%94%E7%B3%BB%E6%96%B9%E5%BC%8F%EF%BC%88%E5%8F%AF%E9%80%89%EF%BC%89%EF%BC%9A%0A">发送预约咨询邮件</a>
+    </div>
   </div>
 </section>
 <section class="section faq" id="faq">
@@ -745,9 +773,15 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
         <div class="loc-row"><dt>地铁</dt><dd>新盆唐线 光教中央站 下车步行约7分钟<br>（位于光教湖水公园与光教中央站之间）<small>신분당선 광교중앙역 도보 7분</small></dd></div>
         <div class="loc-row"><dt>自驾导航</dt><dd>KakaoNavi / TMap 搜索 "스튜디오 온더탑"<small>Studio On The Top</small></dd></div>
         <div class="loc-row"><dt>停车</dt><dd>免费停车 — 按使用时长充分提供停车支持</dd></div>
-        <div class="loc-row"><dt>电话</dt><dd>+82 10-5080-8209</dd></div>
-        <div class="loc-row"><dt>邮箱</dt><dd>onthetop88@naver.com</dd></div>
+        <div class="loc-row"><dt>电话</dt><dd><a href="tel:+821050808209">+82 10-5080-8209</a></dd></div>
+        <div class="loc-row"><dt>邮箱</dt><dd><a href="mailto:onthetop88@naver.com">onthetop88@naver.com</a></dd></div>
       </dl>
+      <div class="taxi-card">
+        <p class="taxi-label">出租车 · 请出示给司机</p>
+        <p class="taxi-ko" lang="ko">경기 수원시 영통구 법조로 25<br>SK뷰레이크타워 오피스 A동</p>
+        <p class="taxi-sub" lang="ko">신분당선 광교중앙역 근처</p>
+        <button type="button" class="taxi-copy" data-copy="경기 수원시 영통구 법조로 25 SK뷰레이크타워" data-done="已复制 ✓">复制韩文地址</button>
+      </div>
     </div>
     <div class="reveal">
       <p class="section-label">Contact</p><h2 class="section-title">预约与咨询</h2>
@@ -755,10 +789,12 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
         <a class="contact-btn primary js-book" href="#" target="_blank" rel="noopener">NAVER 在线预约 <em>BOOKING</em></a>
         <a class="contact-btn" href="https://open.kakao.com/o/sBq7eswe" target="_blank" rel="noopener">KakaoTalk 在线咨询 <em>OPEN CHAT</em></a>
         <a class="contact-btn" href="https://map.naver.com/p/entry/place/1653118958" target="_blank" rel="noopener">NAVER 地图 查看位置 <em>NAVER MAP</em></a>
-        <a class="contact-btn" href="https://www.google.com/maps/search/?api=1&amp;query=SK+View+Lake+Tower+25+Beopjo-ro+Suwon" target="_blank" rel="noopener">Google 地图 查看位置 <em>GOOGLE MAP</em></a>
+        <a class="contact-btn" href="https://maps.google.com/?cid=13502648406861623749" target="_blank" rel="noopener">Google 地图 查看位置 <em>GOOGLE MAP</em></a>
+        <a class="contact-btn" href="https://map.kakao.com/link/search/%EA%B4%91%EA%B5%90%20SK%EB%B7%B0%EB%A0%88%EC%9D%B4%ED%81%AC%ED%83%80%EC%9B%8C" target="_blank" rel="noopener">KakaoMap 查看位置 <em>KAKAO MAP</em></a>
         <a class="contact-btn" href="mailto:onthetop88@naver.com">发送邮件咨询 <em>E-MAIL</em></a>
       </div>
       <p class="contact-tip">※ 推荐使用 NAVER 在线预约实时确认时段；咨询以 KakaoTalk 最为便捷。</p>
+      <p class="map-tip">※ 在韩国，Google 地图可能无法提供步行或驾车导航，建议使用 NAVER 地图或 KakaoMap。</p>
     </div>
   </div>
   <div class="loc-video reveal">
@@ -769,13 +805,12 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
 <footer class="footer">
   <div class="footer-inner">
     <p class="footer-brand">ON THE TOP STUDIO</p>
-    <p>Studio ON THE TOP · TOPFLEX Co., Ltd.（株式会社 탑플렉스）｜ 代表：Yeon Hyung-jin（연형진）<br>营业执照号（사업자등록번호）：112-86-02208<br>地址：京畿道水原市灵通区法曹路25号 SK VIEW LAKE TOWER A栋 3516室<br>电话：+82 10-5080-8209 ｜ 邮箱：onthetop88@naver.com</p>
+    <p>Studio ON THE TOP · TOPFLEX Co., Ltd.（株式会社 탑플렉스）｜ 代表：Yeon Hyung-jin（연형진）<br>营业执照号（사업자등록번호）：112-86-02208<br>地址：京畿道水原市灵通区法曹路25号 SK VIEW LAKE TOWER A栋 3516室<br>电话：<a href="tel:+821050808209">+82 10-5080-8209</a> ｜ 邮箱：<a href="mailto:onthetop88@naver.com">onthetop88@naver.com</a></p>
     <div class="footer-links">
       <a class="js-book" href="#" target="_blank" rel="noopener">在线预约</a>
-      <a href="https://onthetop.kr/" target="_blank" rel="noopener">한국어 KR</a>
+      <a href="https://onthetop.kr/">한국어 KR</a>
       <a href="https://onthetop.kr/en.html">English</a>
-      <a href="https://onthetop.kr/?mode=policy" target="_blank" rel="noopener">使用条款</a>
-      <a href="https://onthetop.kr/?mode=privacy" target="_blank" rel="noopener">隐私政策</a>
+      <a href="#booking">预约与退款规定</a>
     </div>
     <p class="footer-copy">Copyright © 2026 Studio ON THE TOP. All rights reserved.</p>
   </div>
@@ -811,6 +846,14 @@ document.addEventListener("keydown",function(e){if(!lb.classList.contains("open"
 var VIDEOS=[{id:"HnS1ZDsli5k",label:"工作室介绍"},{id:"qtyAcY2PgE8",label:"新娘派对"},{id:"MKfLLCZui9s",label:"求婚"},{id:"CdZOefE0DJY",label:"寿宴"},{id:"DMshuEujs0g",label:"会议室"}];
 var vTabs=document.getElementById("videoTabs"),vFrame=document.getElementById("videoFrame");
 VIDEOS.forEach(function(v,i){var b=document.createElement("button");b.className="v-tab"+(i===0?" active":"");b.textContent=v.label;b.addEventListener("click",function(){vTabs.querySelectorAll(".v-tab").forEach(function(x){x.classList.remove("active");});b.classList.add("active");vFrame.src="https://www.youtube.com/embed/"+v.id;});vTabs.appendChild(b);});
+</script>
+<script>
+document.querySelectorAll('.taxi-copy').forEach(function(b){b.addEventListener('click',function(){
+  var t=b.getAttribute('data-copy'),d=b.getAttribute('data-done'),o=b.textContent;
+  function ok(){b.textContent=d;setTimeout(function(){b.textContent=o},1800);}
+  function fb(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok();}catch(e){}document.body.removeChild(a);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb);}else{fb();}
+});});
 </script>
 </body>
 </html>

@@ -549,6 +549,10 @@ img{max-width:100%;width:100%;display:block;height:auto}
 
 /* ── 원본형 헤더: 가운데 로고 + 우측 언어 버튼 ── */
 .site-head{position:relative;background:#EFE5CF;padding:26px 20px 20px;text-align:center;border-bottom:1px solid #DFD2B4}
+.lang-hint{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:10px 48px 10px 16px;background:#3E3327;color:#F6EFE3;font-size:.88rem;position:relative}
+.lang-hint[hidden]{display:none}
+.lang-hint a{color:#fff;font-weight:600;border-bottom:1px solid rgba(255,255,255,.55);padding:2px 0}
+.lh-close{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:36px;height:36px;background:none;border:none;color:#F6EFE3;font-size:1.3rem;cursor:pointer}
 .site-logo{font-family:'Noto Serif KR',serif;font-size:clamp(1.6rem,4vw,2.1rem);font-weight:700;letter-spacing:.04em;color:#4A3B2A}
 .site-logo a{color:inherit;text-decoration:none}
 .site-sub{font-size:.78rem;color:#8F7D5E;letter-spacing:.24em;margin-top:4px}
@@ -760,6 +764,13 @@ footer a[href^="tel:"],footer a[href^="mailto:"],#access a[href^="tel:"]{padding
 <link rel="alternate" type="application/rss+xml" title="스튜디오 온더탑" href="https://onthetop.kr/rss.xml">
 </head>
 <body>
+
+<div id="langHint" class="lang-hint" hidden>
+  <span class="lh-text">This site is also available in</span>
+  <a href="en.html" lang="en">English</a>
+  <a href="cn.html" lang="zh-CN">中文</a>
+  <button type="button" class="lh-close" aria-label="Close">×</button>
+</div>
 
 <header class="site-head">
   <button id="hamb" class="hamb" aria-label="메뉴 열기">☰</button>
@@ -1328,5 +1339,22 @@ window.addEventListener('load', () => {
 });
 </script>
 
+<script>
+// 한국어가 아닌 브라우저로 들어온 방문객에게만 영어·중국어 페이지 안내 (닫으면 다시 안 뜸)
+(() => {
+  const el = document.getElementById('langHint'); if (!el) return;
+  const lang = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+  if (!lang || lang.startsWith('ko')) return;
+  try { if (localStorage.getItem('otLangHint') === 'off') return; } catch (e) {}
+  if (lang.startsWith('zh')) {
+    el.querySelector('.lh-text').textContent = '本网站提供';
+    el.insertBefore(el.querySelector('a[lang="zh-CN"]'), el.querySelector('a[lang="en"]'));
+  }
+  el.hidden = false;
+  el.querySelector('.lh-close').addEventListener('click', () => {
+    el.hidden = true; try { localStorage.setItem('otLangHint', 'off'); } catch (e) {}
+  });
+})();
+</script>
 </body>
 </html>

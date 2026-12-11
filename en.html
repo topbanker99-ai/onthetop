@@ -545,6 +545,24 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
 .contact-btn.primary{background:var(--naver);border-color:var(--naver);color:#fff}
 .contact-btn.primary em{color:rgba(255,255,255,.85)}
 .contact-btn.primary:hover{background:#02a94d;border-color:#02a94d}
+.hero-rating{margin-top:26px;font-size:.84rem;letter-spacing:.1em;opacity:0;animation:rise 1s 1.5s forwards}
+.hero-rating a{color:rgba(255,255,255,.92);border-bottom:1px solid rgba(255,255,255,.45);padding-bottom:2px}
+.hero-rating b{color:#f3d48a;font-weight:500}
+.intl-box{margin-top:36px;padding:24px 26px;background:var(--white);border:1px solid var(--line);border-left:3px solid var(--gold)}
+.intl-title{font-family:var(--serif-sc);font-weight:600;letter-spacing:.06em;color:var(--ink);margin-bottom:10px}
+.intl-box ul{margin:0 0 18px;padding-left:1.1em;color:var(--ink-soft);font-size:.9rem;line-height:1.75}
+.intl-box li{margin-bottom:6px}
+.intl-box .btn{padding:13px 28px;font-size:.8rem;letter-spacing:.14em}
+.taxi-card{margin-top:28px;padding:22px 24px;background:var(--ink);color:var(--ivory);border-radius:4px}
+.taxi-label{font-size:.75rem;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;margin-bottom:10px}
+.taxi-ko,.taxi-sub{font-family:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;word-break:keep-all}
+.taxi-ko{font-size:1.35rem;font-weight:600;line-height:1.5;letter-spacing:.01em}
+.taxi-sub{font-size:.95rem;opacity:.8;margin-top:4px}
+.taxi-copy{margin-top:14px;background:transparent;color:var(--ivory);border:1px solid rgba(255,255,255,.45);padding:10px 18px;font-size:.78rem;letter-spacing:.12em;cursor:pointer;font-family:inherit}
+.taxi-copy:hover{background:rgba(255,255,255,.1)}
+.map-tip{font-size:.78rem;color:#a39d92;margin-top:10px;letter-spacing:.04em;line-height:1.6}
+.loc-row dd a{color:inherit;border-bottom:1px solid var(--line)}
+@media (max-width:420px){.contact-btn em{display:none}.contact-btn{padding:18px 22px}}
 .contact-tip{font-size:.78rem;color:#a39d92;margin-top:18px;letter-spacing:.06em}
 .loc-video{max-width:1180px;margin:70px auto 0}
 .loc-video h4{font-family:var(--serif-sc);font-size:1.05rem;font-weight:600;letter-spacing:.14em}
@@ -604,7 +622,7 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
     <a href="#location">Location</a>
     <a class="nav-book js-book" href="#booking">Book Now</a>
     <span class="lang">
-      <a href="https://onthetop.kr/" target="_blank" rel="noopener">KR</a>
+      <a href="https://onthetop.kr/">KR</a>
       <a href="https://onthetop.kr/cn.html">中文</a>
       <span class="cur">EN</span>
     </span>
@@ -623,6 +641,7 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
       <a class="btn btn-gold" href="https://open.kakao.com/o/sBq7eswe" target="_blank" rel="noopener">KakaoTalk Chat</a>
       <a class="btn btn-ghost" href="#location">Find Us</a>
     </div>
+    <p class="hero-rating"><a href="https://onthetop.kr/#testimonials"><b>★ 4.94</b> / 5 · 170+ NAVER reviews</a></p>
   </div>
   <div class="hero-scroll">SCROLL</div>
 </section>
@@ -706,6 +725,15 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
       <a class="btn btn-gold" href="https://open.kakao.com/o/sBq7eswe" target="_blank" rel="noopener">KakaoTalk Chat</a>
     </div>
     <p class="booking-note">* The NAVER booking page is in Korean. If you need any help, feel free to message us on KakaoTalk (English is welcome).</p>
+    <div class="intl-box reveal">
+      <p class="intl-title">Booking from abroad, or no Korean account?</p>
+      <ul>
+        <li>NAVER booking needs a NAVER account. The booking page is in Korean, but your browser’s translate button (Chrome, Safari) can show it in English.</li>
+        <li>No NAVER or KakaoTalk? Email us your date, time, number of guests and occasion, and we will get back to you.</li>
+        <li>All prices are in Korean won (₩, KRW).</li>
+      </ul>
+      <a class="btn btn-gold" href="mailto:onthetop88@naver.com?subject=Booking%20inquiry%20-%20Studio%20On%20The%20Top&amp;body=Date%3A%0ATime%20/%20package%3A%0ANumber%20of%20guests%3A%0AOccasion%3A%0AName%3A%0APhone%20or%20messenger%20%28optional%29%3A%0A">Email a booking inquiry</a>
+    </div>
   </div>
 </section>
 <section class="section faq" id="faq">
@@ -745,9 +773,15 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
         <div class="loc-row"><dt>Subway</dt><dd>Shinbundang Line — Gwanggyo Jungang Station, 7 min walk<br>(between Gwanggyo Lake Park and the station)<small>신분당선 광교중앙역 도보 7분</small></dd></div>
         <div class="loc-row"><dt>Navigation</dt><dd>Search "스튜디오 온더탑" in KakaoNavi / TMap<small>Studio On The Top</small></dd></div>
         <div class="loc-row"><dt>Parking</dt><dd>Free parking — provided based on your booking duration</dd></div>
-        <div class="loc-row"><dt>Phone</dt><dd>+82 10-5080-8209</dd></div>
-        <div class="loc-row"><dt>Email</dt><dd>onthetop88@naver.com</dd></div>
+        <div class="loc-row"><dt>Phone</dt><dd><a href="tel:+821050808209">+82 10-5080-8209</a></dd></div>
+        <div class="loc-row"><dt>Email</dt><dd><a href="mailto:onthetop88@naver.com">onthetop88@naver.com</a></dd></div>
       </dl>
+      <div class="taxi-card">
+        <p class="taxi-label">Taxi · Show this to the driver</p>
+        <p class="taxi-ko" lang="ko">경기 수원시 영통구 법조로 25<br>SK뷰레이크타워 오피스 A동</p>
+        <p class="taxi-sub" lang="ko">신분당선 광교중앙역 근처</p>
+        <button type="button" class="taxi-copy" data-copy="경기 수원시 영통구 법조로 25 SK뷰레이크타워" data-done="Copied ✓">Copy Korean address</button>
+      </div>
     </div>
     <div class="reveal">
       <p class="section-label">Contact</p><h2 class="section-title">Book &amp; Contact</h2>
@@ -755,10 +789,12 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
         <a class="contact-btn primary js-book" href="#" target="_blank" rel="noopener">Book on NAVER <em>BOOKING</em></a>
         <a class="contact-btn" href="https://open.kakao.com/o/sBq7eswe" target="_blank" rel="noopener">KakaoTalk Chat <em>OPEN CHAT</em></a>
         <a class="contact-btn" href="https://map.naver.com/p/entry/place/1653118958" target="_blank" rel="noopener">View on NAVER Map <em>NAVER MAP</em></a>
-        <a class="contact-btn" href="https://www.google.com/maps/search/?api=1&amp;query=SK+View+Lake+Tower+25+Beopjo-ro+Suwon" target="_blank" rel="noopener">View on Google Map <em>GOOGLE MAP</em></a>
+        <a class="contact-btn" href="https://maps.google.com/?cid=13502648406861623749" target="_blank" rel="noopener">View on Google Map <em>GOOGLE MAP</em></a>
+        <a class="contact-btn" href="https://map.kakao.com/link/search/%EA%B4%91%EA%B5%90%20SK%EB%B7%B0%EB%A0%88%EC%9D%B4%ED%81%AC%ED%83%80%EC%9B%8C" target="_blank" rel="noopener">View on KakaoMap <em>KAKAO MAP</em></a>
         <a class="contact-btn" href="mailto:onthetop88@naver.com">Send us an Email <em>E-MAIL</em></a>
       </div>
       <p class="contact-tip">* NAVER booking shows availability in real time; for questions, KakaoTalk is the quickest way to reach us.</p>
+      <p class="map-tip">* In Korea, Google Maps may not give walking or driving directions. NAVER Map or KakaoMap works best.</p>
     </div>
   </div>
   <div class="loc-video reveal">
@@ -769,13 +805,12 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
 <footer class="footer">
   <div class="footer-inner">
     <p class="footer-brand">ON THE TOP STUDIO</p>
-    <p>Studio ON THE TOP · TOPFLEX Co., Ltd. ｜ CEO: Yeon Hyung-jin<br>Business Reg. No.: 112-86-02208<br>SK View Lake Tower, Bldg A #3516, 25 Beopjo-ro, Yeongtong-gu, Suwon, Gyeonggi, Korea<br>Phone: +82 10-5080-8209 ｜ Email: onthetop88@naver.com</p>
+    <p>Studio ON THE TOP · TOPFLEX Co., Ltd. ｜ CEO: Yeon Hyung-jin<br>Business Reg. No.: 112-86-02208<br>SK View Lake Tower, Bldg A #3516, 25 Beopjo-ro, Yeongtong-gu, Suwon, Gyeonggi, Korea<br>Phone: <a href="tel:+821050808209">+82 10-5080-8209</a> ｜ Email: <a href="mailto:onthetop88@naver.com">onthetop88@naver.com</a></p>
     <div class="footer-links">
       <a class="js-book" href="#" target="_blank" rel="noopener">Book Now</a>
-      <a href="https://onthetop.kr/" target="_blank" rel="noopener">한국어 KR</a>
+      <a href="https://onthetop.kr/">한국어 KR</a>
       <a href="https://onthetop.kr/cn.html">中文</a>
-      <a href="https://onthetop.kr/?mode=policy" target="_blank" rel="noopener">Terms</a>
-      <a href="https://onthetop.kr/?mode=privacy" target="_blank" rel="noopener">Privacy</a>
+      <a href="#booking">Booking &amp; refund policy</a>
     </div>
     <p class="footer-copy">Copyright © 2026 Studio ON THE TOP. All rights reserved.</p>
   </div>
@@ -811,6 +846,14 @@ document.addEventListener("keydown",function(e){if(!lb.classList.contains("open"
 var VIDEOS=[{id:"HnS1ZDsli5k",label:"Studio Intro"},{id:"qtyAcY2PgE8",label:"Bridal Shower"},{id:"MKfLLCZui9s",label:"Proposal"},{id:"CdZOefE0DJY",label:"Milestone"},{id:"DMshuEujs0g",label:"Meeting"}];
 var vTabs=document.getElementById("videoTabs"),vFrame=document.getElementById("videoFrame");
 VIDEOS.forEach(function(v,i){var b=document.createElement("button");b.className="v-tab"+(i===0?" active":"");b.textContent=v.label;b.addEventListener("click",function(){vTabs.querySelectorAll(".v-tab").forEach(function(x){x.classList.remove("active");});b.classList.add("active");vFrame.src="https://www.youtube.com/embed/"+v.id;});vTabs.appendChild(b);});
+</script>
+<script>
+document.querySelectorAll('.taxi-copy').forEach(function(b){b.addEventListener('click',function(){
+  var t=b.getAttribute('data-copy'),d=b.getAttribute('data-done'),o=b.textContent;
+  function ok(){b.textContent=d;setTimeout(function(){b.textContent=o},1800);}
+  function fb(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok();}catch(e){}document.body.removeChild(a);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb);}else{fb();}
+});});
 </script>
 </body>
 </html>
