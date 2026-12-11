@@ -773,6 +773,10 @@ footer a[href^="tel:"],footer a[href^="mailto:"],#access a[href^="tel:"]{padding
 .hx-desc{font-size:1.02rem;color:#f1e9da;line-height:1.75;word-break:keep-all}
 .hx-btns{margin-top:26px;display:flex;gap:10px;flex-wrap:wrap}
 .hx .btn.hx-naver{background:#03C75A;border-color:#03C75A;color:#fff}
+.home-hero.home-wide{max-width:none;padding:0}
+.home-hero.home-wide img{display:block;width:100%;height:min(42.9vw,470px);object-fit:cover;object-position:50% 62%;border-radius:0}
+#home>.home-title{margin-top:22px}
+@media (max-width:760px){.home-hero.home-wide img{height:300px;object-position:50% 50%}}
 .hx-propose{background-image:url('images/hero-propose-1920.webp');--hxc:#F0B45C;--mx:76%}
 .hx-wedding{background-image:url('images/hero-wedding-1920.webp');--hxc:#F2B8C6;--mx:82%}
 .hx-meeting{background-image:url('images/hero-meeting-1920.webp');--hxc:#8FB4D9;--mx:70%}
@@ -861,9 +865,8 @@ footer a[href^="tel:"],footer a[href^="mailto:"],#access a[href^="tel:"]{padding
 <main>
 
   <section class="page" id="home">
-    <div class="home-divider">SAVE MEMORIE</div>
-    <div class="home-hero">
-      <picture><source type="image/webp" srcset="images/hero-800.webp 800w, images/hero-1100.webp 1100w, images/hero-1920.webp 1920w" sizes="(min-width:780px) 752px, calc(100vw - 28px)"><img src="https://cdn.imweb.me/thumbnail/20250122/52b38e74fc341.jpg" alt="광교호수공원 뷰 아치창 브라이덜샤워 셋팅 — 광교 파티룸 스튜디오 온더탑" width="1920" height="1337" fetchpriority="high"></picture>
+    <div class="home-hero home-wide">
+      <picture><source type="image/webp" media="(max-width:760px)" srcset="images/hero-home-1100.webp"><source type="image/webp" srcset="images/hero-home-1920.webp"><img src="images/hero-home-1920.webp" alt="광교호수공원 뷰 아치창 브라이덜샤워 셋팅 분위기 이미지 — 광교 파티룸 스튜디오 온더탑" width="1920" height="823" fetchpriority="high"></picture>
     </div>
     <p class="home-title"><span class="big">ON THE TOP</span><span class="small">studio</span></p>
     <p class="home-sub">생일, 브라이덜 샤워, 환갑 모든 소중한 추억을 위한 장소</p>
