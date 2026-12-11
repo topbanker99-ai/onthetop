@@ -345,6 +345,9 @@ footer a[href^="tel:"],footer a[href^="mailto:"],#access a[href^="tel:"]{padding
 #home>.home-title{margin-top:22px}
 @media (max-width:760px){.home-hero.home-wide img{height:300px;object-position:50% 50%}}
 .hx-propose{background-image:url('/images/hero-propose-1920.webp');--hxc:#F0B45C;--mx:76%}
+/* 프로포즈 히어로 연필 손글씨 표기 (사진과 같은 비율로 겹침: PC는 cover, 모바일은 높이 300px·가로 76% 위치) */
+.hx-anno{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.55))}
+@media (max-width:760px){.hx-anno{inset:auto;top:0;left:calc((100% - 700px) * .76);width:700px;height:300px}}
 .hx-wedding{background-image:url('/images/hero-wedding-1920.webp');--hxc:#F2B8C6;--mx:82%}
 .hx-meeting{background-image:url('/images/hero-meeting-1920.webp');--hxc:#8FB4D9;--mx:70%}
 .hx-bridal{background-image:url('/images/hero-bridal-1920.webp');--hxc:#F7C9D2;--mx:50%}
