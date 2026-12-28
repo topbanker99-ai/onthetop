@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://onthetop.kr/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://onthetop.kr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://onthetop.kr/en.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://onthetop.kr/cn.html"/>
@@ -56,7 +56,6 @@
     <image:image><image:loc>https://onthetop.kr/images/imweb/20260221/1e4dcb23b6187.jpg</image:loc></image:image>
     <image:image><image:loc>https://onthetop.kr/images/imweb/20260221/0e9fc1c6f929f.jpg</image:loc></image:image>
     <image:image><image:loc>https://onthetop.kr/images/imweb/20260221/040447f023186.jpg</image:loc></image:image>
-    <image:image><image:loc>https://onthetop.kr/images/imweb/upload/S202501222d792e3104ae6/369d9aa9c123b.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://onthetop.kr/en.html</loc>

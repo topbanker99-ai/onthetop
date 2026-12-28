@@ -211,7 +211,30 @@ img{max-width:100%;width:100%;display:block;height:auto}
 .btn.ghost:hover{background:var(--sand)}
 .btn.kakao{background:#FAE100;border-color:#FAE100;color:#3C1E1E}
 .btn.kakao:hover{background:#F2D900}
-.yt-thumb{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);margin-top:6px}
+.rv-head{font-size:1.05rem;font-weight:700;margin:28px 0 2px}
+.access-wrap .rv-sub{font-size:.88rem;color:var(--brown-soft);margin-bottom:12px}
+.route-vids{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rv{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;min-width:0;display:flex;flex-direction:column}
+.rv-media{position:relative;display:block;aspect-ratio:16/9;background:#1E1A16;overflow:hidden}
+.rv-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s}
+a.rv-media:hover img{transform:scale(1.03)}
+.rv-play{position:absolute;left:50%;top:50%;width:66px;height:46px;margin:-23px 0 0 -33px;border-radius:13px;background:rgba(30,26,22,.74);transition:background .2s}
+.rv-play::after{content:"";position:absolute;left:26px;top:14px;border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff}
+a.rv-media:hover .rv-play,a.rv-media:focus-visible .rv-play{background:#FF0033}
+a.rv-media:focus-visible{outline:3px solid var(--lake);outline-offset:-3px}
+.rv-media iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.rv-bar{display:flex;flex-direction:column;gap:10px;padding:12px 14px 14px}
+.access-wrap .rv-title{margin:0;font-size:.98rem;line-height:1.35}
+.rv-title b{display:block;font-weight:700}
+.rv-title span{font-size:.82rem;color:var(--brown-soft)}
+.rv-actions{display:flex;gap:8px;flex-wrap:wrap}
+.rv-btn{font:inherit;font-size:.86rem;font-weight:600;padding:9px 16px;min-height:40px;border-radius:999px;cursor:pointer;border:1px solid var(--brown);background:var(--brown);color:var(--cream)}
+.rv-btn.ghost{background:transparent;color:var(--brown)}
+.rv-btn.ghost:hover{background:var(--sand)}
+.rv-btn.done{background:var(--lake);border-color:var(--lake);color:#fff}
+.rv-btn:focus-visible{outline:2px solid var(--lake);outline-offset:2px}
+.access-wrap .rv-msg{min-height:1.4em;margin:10px 2px 0;font-size:.86rem;color:var(--lake);word-break:break-all}
+@media (max-width:760px){.route-vids{grid-template-columns:1fr}}
 
 .home-reviews{margin:34px 0 8px}
 .mini-head{max-width:1060px;margin:0 auto 14px;padding:0 22px;font-size:.85rem;letter-spacing:.12em;color:#8F7D5E;font-weight:600}

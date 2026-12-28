@@ -534,6 +534,38 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "스튜디오 온더탑 오시는 길 (차량)",
+    "description": "스튜디오 온더탑(경기도 수원시 영통구 법조로 25, SK뷰레이크타워 오피스 A동 3516호)까지 차량으로 오는 길을 보여 주는 안내 영상입니다.",
+    "thumbnailUrl": [
+      "https://i.ytimg.com/vi/w7si7NL9gb0/maxresdefault.jpg"
+    ],
+    "uploadDate": "2022-08-25T01:29:34-07:00",
+    "duration": "PT1M26S",
+    "embedUrl": "https://www.youtube.com/embed/w7si7NL9gb0",
+    "url": "https://www.youtube.com/watch?v=w7si7NL9gb0",
+    "inLanguage": "ko"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "스튜디오 온더탑 오시는 길 (도보)",
+    "description": "신분당선 광교중앙역에서 스튜디오 온더탑(SK뷰레이크타워 오피스 A동 3516호)까지 걸어서 오는 길을 보여 주는 안내 영상입니다.",
+    "thumbnailUrl": [
+      "https://i.ytimg.com/vi/TYT-POOzLdU/maxresdefault.jpg"
+    ],
+    "uploadDate": "2022-08-24T22:57:45-07:00",
+    "duration": "PT1M31S",
+    "embedUrl": "https://www.youtube.com/embed/TYT-POOzLdU",
+    "url": "https://www.youtube.com/watch?v=TYT-POOzLdU",
+    "inLanguage": "ko"
+  }
+]
+</script>
 
 <style>
 :root{
@@ -657,7 +689,30 @@ img{max-width:100%;width:100%;display:block;height:auto}
 .btn.ghost:hover{background:var(--sand)}
 .btn.kakao{background:#FAE100;border-color:#FAE100;color:#3C1E1E}
 .btn.kakao:hover{background:#F2D900}
-.yt-thumb{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);margin-top:6px}
+.rv-head{font-size:1.05rem;font-weight:700;margin:28px 0 2px}
+.access-wrap .rv-sub{font-size:.88rem;color:var(--brown-soft);margin-bottom:12px}
+.route-vids{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rv{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;min-width:0;display:flex;flex-direction:column}
+.rv-media{position:relative;display:block;aspect-ratio:16/9;background:#1E1A16;overflow:hidden}
+.rv-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s}
+a.rv-media:hover img{transform:scale(1.03)}
+.rv-play{position:absolute;left:50%;top:50%;width:66px;height:46px;margin:-23px 0 0 -33px;border-radius:13px;background:rgba(30,26,22,.74);transition:background .2s}
+.rv-play::after{content:"";position:absolute;left:26px;top:14px;border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff}
+a.rv-media:hover .rv-play,a.rv-media:focus-visible .rv-play{background:#FF0033}
+a.rv-media:focus-visible{outline:3px solid var(--lake);outline-offset:-3px}
+.rv-media iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.rv-bar{display:flex;flex-direction:column;gap:10px;padding:12px 14px 14px}
+.access-wrap .rv-title{margin:0;font-size:.98rem;line-height:1.35}
+.rv-title b{display:block;font-weight:700}
+.rv-title span{font-size:.82rem;color:var(--brown-soft)}
+.rv-actions{display:flex;gap:8px;flex-wrap:wrap}
+.rv-btn{font:inherit;font-size:.86rem;font-weight:600;padding:9px 16px;min-height:40px;border-radius:999px;cursor:pointer;border:1px solid var(--brown);background:var(--brown);color:var(--cream)}
+.rv-btn.ghost{background:transparent;color:var(--brown)}
+.rv-btn.ghost:hover{background:var(--sand)}
+.rv-btn.done{background:var(--lake);border-color:var(--lake);color:#fff}
+.rv-btn:focus-visible{outline:2px solid var(--lake);outline-offset:2px}
+.access-wrap .rv-msg{min-height:1.4em;margin:10px 2px 0;font-size:.86rem;color:var(--lake);word-break:break-all}
+@media (max-width:760px){.route-vids{grid-template-columns:1fr}}
 
 .home-reviews{margin:34px 0 8px}
 .mini-head{max-width:1060px;margin:0 auto 14px;padding:0 22px;font-size:.85rem;letter-spacing:.12em;color:#8F7D5E;font-weight:600}
@@ -1244,9 +1299,31 @@ footer a[href^="tel:"],footer a[href^="mailto:"],#access a[href^="tel:"]{padding
         <a class="btn ghost" href="https://www.instagram.com/onthetop_official_kr/" target="_blank" rel="noopener">인스타그램</a>
         <a class="btn ghost" href="https://blog.naver.com/onthetop88" target="_blank" rel="noopener">네이버 블로그</a>
       </div>
-      <a class="yt-thumb" href="https://map.naver.com/p/entry/place/1653118958" target="_blank" rel="noopener" aria-label="오시는 길 차량 안내">
-        <img src="images/imweb/upload/S202501222d792e3104ae6/369d9aa9c123b.jpg" alt="스튜디오 온더탑 오시는 길 차량 안내" width="1280" height="720" loading="lazy">
-      </a>
+      <h3 class="rv-head">오시는 길 영상</h3>
+      <p class="rv-sub">누르면 바로 재생돼요. 함께 오는 분들께는 링크를 복사해서 보내 주세요.</p>
+      <div class="route-vids">
+        <div class="rv" data-yt="w7si7NL9gb0">
+          <a class="rv-media" href="https://www.youtube.com/watch?v=w7si7NL9gb0" target="_blank" rel="noopener" aria-label="차량으로 오시는 길 영상 재생">
+            <img src="https://i.ytimg.com/vi/w7si7NL9gb0/maxresdefault.jpg" alt="스튜디오 온더탑 오시는 길 (차량) 안내 영상" width="1280" height="720" loading="lazy">
+            <span class="rv-play" aria-hidden="true"></span>
+          </a>
+          <div class="rv-bar">
+            <p class="rv-title"><b>차량으로 오시는 길</b><span>1분 26초</span></p>
+            <div class="rv-actions"><button type="button" class="rv-btn rv-go">▶ 영상 보기</button><button type="button" class="rv-btn ghost rv-copy" data-url="https://youtu.be/w7si7NL9gb0">링크 복사</button></div>
+          </div>
+        </div>
+        <div class="rv" data-yt="TYT-POOzLdU">
+          <a class="rv-media" href="https://www.youtube.com/watch?v=TYT-POOzLdU" target="_blank" rel="noopener" aria-label="도보로 오시는 길 영상 재생">
+            <img src="https://i.ytimg.com/vi/TYT-POOzLdU/maxresdefault.jpg" alt="스튜디오 온더탑 오시는 길 (도보) 안내 영상" width="1280" height="720" loading="lazy">
+            <span class="rv-play" aria-hidden="true"></span>
+          </a>
+          <div class="rv-bar">
+            <p class="rv-title"><b>도보로 오시는 길</b><span>광교중앙역에서 · 1분 31초</span></p>
+            <div class="rv-actions"><button type="button" class="rv-btn rv-go">▶ 영상 보기</button><button type="button" class="rv-btn ghost rv-copy" data-url="https://youtu.be/TYT-POOzLdU">링크 복사</button></div>
+          </div>
+        </div>
+      </div>
+      <p class="rv-msg" role="status" aria-live="polite"></p>
     </div>
   </section>
 
@@ -1425,6 +1502,54 @@ window.addEventListener('load', () => {
   el.hidden = false;
   el.querySelector('.lh-close').addEventListener('click', () => {
     el.hidden = true; try { localStorage.setItem('otLangHint', 'off'); } catch (e) {}
+  });
+})();
+</script>
+<script>
+/* 오시는 길 영상: 누르면 그 자리에서 유튜브 재생, 링크 복사 */
+(function(){
+  var msg = document.querySelector('.rv-msg');
+  function say(t){ if (msg) msg.textContent = t; }
+  function play(card){
+    var media = card.querySelector('.rv-media');
+    if (!media || media.tagName !== 'A') return;
+    var id = card.getAttribute('data-yt');
+    var box = document.createElement('div'); box.className = 'rv-media';
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
+    f.title = card.querySelector('.rv-title b').textContent + ' 영상';
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.allowFullscreen = true;
+    box.appendChild(f); media.replaceWith(box);
+    var go = card.querySelector('.rv-go'); if (go) { go.disabled = true; go.textContent = '재생 중'; }
+  }
+  function copyText(t){
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t);
+    return new Promise(function(ok, no){
+      var a = document.createElement('textarea'); a.value = t; a.setAttribute('readonly', '');
+      a.style.position = 'fixed'; a.style.opacity = '0'; document.body.appendChild(a); a.select();
+      var r = false; try { r = document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(a); r ? ok() : no();
+    });
+  }
+  document.querySelectorAll('.rv[data-yt]').forEach(function(card){
+    var media = card.querySelector('.rv-media');
+    media.addEventListener('click', function(e){
+      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault(); play(card);
+    });
+    card.querySelector('.rv-go').addEventListener('click', function(){ play(card); });
+    var cb = card.querySelector('.rv-copy');
+    cb.addEventListener('click', function(){
+      var url = cb.getAttribute('data-url'), name = card.querySelector('.rv-title b').textContent;
+      copyText(url).then(function(){
+        cb.textContent = '복사됨 ✓'; cb.classList.add('done');
+        say(name + ' 영상 링크를 복사했어요. 카카오톡이나 문자에 붙여넣어 보내 주세요.');
+        setTimeout(function(){ cb.textContent = '링크 복사'; cb.classList.remove('done'); }, 2200);
+      }, function(){
+        say('복사가 안 되면 이 주소를 보내 주세요: ' + url);
+      });
+    });
   });
 })();
 </script>
