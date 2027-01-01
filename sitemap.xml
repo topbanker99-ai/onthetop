@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://onthetop.kr/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://onthetop.kr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://onthetop.kr/en.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://onthetop.kr/cn.html"/>
@@ -59,7 +59,7 @@
   </url>
   <url>
     <loc>https://onthetop.kr/en.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://onthetop.kr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://onthetop.kr/en.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://onthetop.kr/cn.html"/>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://onthetop.kr/cn.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://onthetop.kr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://onthetop.kr/en.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://onthetop.kr/cn.html"/>
@@ -113,7 +113,7 @@
   </url>
   <url>
     <loc>https://onthetop.kr/dol/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://onthetop.kr/images/imweb/20260221/32286aa3fb182.jpg</image:loc></image:image>
     <image:image><image:loc>https://onthetop.kr/images/dol_baekil_table.jpg</image:loc></image:image>
     <image:image><image:loc>https://onthetop.kr/images/dol_cheotdol_table.jpg</image:loc></image:image>
@@ -127,7 +127,7 @@
   </url>
   <url>
     <loc>https://onthetop.kr/bridal/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://onthetop.kr/images/hero-bridal-1920.webp</image:loc></image:image>
     <image:image><image:loc>https://onthetop.kr/images/imweb/20260221/b08963f96620a.jpg</image:loc></image:image>
     <image:image><image:loc>https://onthetop.kr/images/imweb/20260221/43f0b5ec340b4.jpg</image:loc></image:image>
@@ -147,7 +147,7 @@
   </url>
   <url>
     <loc>https://onthetop.kr/propose/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://onthetop.kr/images/hero-propose-1920.webp</image:loc></image:image>
     <image:image><image:loc>https://onthetop.kr/images/propose_hero.jpg</image:loc></image:image>
     <image:image><image:loc>https://onthetop.kr/images/party3.jpg</image:loc></image:image>
@@ -166,7 +166,7 @@
   </url>
   <url>
     <loc>https://onthetop.kr/hwangap/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://onthetop.kr/images/imweb/20260221/3d33fa6253003.jpg</image:loc></image:image>
     <image:image><image:loc>https://onthetop.kr/images/imweb/20260221/1856b5d17e94f.jpg</image:loc></image:image>
     <image:image><image:loc>https://onthetop.kr/images/imweb/20260221/36a12008f41bf.jpg</image:loc></image:image>
@@ -178,7 +178,7 @@
   </url>
   <url>
     <loc>https://onthetop.kr/meeting/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://onthetop.kr/images/hero-meeting-1920.webp</image:loc></image:image>
     <image:image><image:loc>https://onthetop.kr/images/imweb/20260221/3596ce6623811.jpg</image:loc></image:image>
     <image:image><image:loc>https://onthetop.kr/images/imweb/20260221/12ca242049137.jpg</image:loc></image:image>
@@ -191,7 +191,7 @@
   </url>
   <url>
     <loc>https://onthetop.kr/wedding/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://onthetop.kr/images/hero-wedding-1920.webp</image:loc></image:image>
     <image:image><image:loc>https://onthetop.kr/images/imweb/20260221/d6e83df6cace4.jpg</image:loc></image:image>
     <image:image><image:loc>https://onthetop.kr/images/imweb/20260221/b1fcec1a9f136.jpg</image:loc></image:image>
